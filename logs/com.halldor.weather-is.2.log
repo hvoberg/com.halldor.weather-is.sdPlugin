@@ -1,0 +1,5 @@
+2026-02-03T20:38:38.388Z DEBUG RegistrationParameters: port=28196
+2026-02-03T20:38:38.389Z DEBUG RegistrationParameters: pluginUUID=5c9e2985722cf99edced685bb8813a5e
+2026-02-03T20:38:38.389Z DEBUG RegistrationParameters: registerEvent=registerPlugin
+2026-02-03T20:38:38.390Z DEBUG RegistrationParameters: info={"application":{"font":"Segoe UI","language":"en","platform":"windows","platformVersion":"10.0.26200","version":"7.2.1.22472"},"colors":{"buttonMouseOverBackgroundColor":"#464646FF","buttonPressedBackgroundColor":"#303030FF","buttonPressedBorderColor":"#646464FF","buttonPressedTextColor":"#969696FF","highlightColor":"#0078FFFF"},"devicePixelRatio":1,"devices":[{"id":"666677e6f9a81c99ae523d37bfda3be6","name":"Stream Deck +","size":{"columns":4,"rows":2},"type":7}],"plugin":{"uuid":"com.halldor.weather-is","version":"0.1.0.0"}}
+2026-02-03T20:38:38.396Z TRACE Connection: {"device":"666677e6f9a81c99ae523d37bfda3be6","deviceInfo":{"name":"Stream Deck +","size":{"columns":4,"rows":2},"type":7},"event":"deviceDidConnect"}

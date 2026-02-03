@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/layout.json",
+  "id": "weather-layout",
+  "items": [
+    { "key": "icon1", "type": "pixmap", "rect": [13, 10, 40, 40] },
+    { "key": "temp1", "type": "text", "rect": [0, 55, 66, 20], "alignment": "center", "fontSize": 14, "fontWeight": 700 },
+    { "key": "day1", "type": "text", "rect": [0, 75, 66, 15], "alignment": "center", "fontSize": 10 },
+
+    { "key": "icon2", "type": "pixmap", "rect": [80, 10, 40, 40] },
+    { "key": "temp2", "type": "text", "rect": [67, 55, 66, 20], "alignment": "center", "fontSize": 14, "fontWeight": 700 },
+    { "key": "day2", "type": "text", "rect": [67, 75, 66, 15], "alignment": "center", "fontSize": 10 },
+
+    { "key": "icon3", "type": "pixmap", "rect": [146, 10, 40, 40] },
+    { "key": "temp3", "type": "text", "rect": [134, 55, 66, 20], "alignment": "center", "fontSize": 14, "fontWeight": 700 },
+    { "key": "day3", "type": "text", "rect": [134, 75, 66, 15], "alignment": "center", "fontSize": 10 }
+  ]
+}
